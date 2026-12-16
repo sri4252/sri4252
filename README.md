@@ -11,7 +11,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-sri4252-181717?style=for-the-badge&logo=github)](https://github.com/sri4252)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srivydehimarni@gmail.com)
-
+![Profile Views](https://komarev.com/ghpvc/?username=sri4252&color=blue&style=for-the-badge&label=Profile+Views)
 </div>
 
 ---
